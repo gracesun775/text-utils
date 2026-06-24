@@ -1,4 +1,4 @@
-from utils import count_words, reverse_words, capitalize_words, remove_duplicates
+from utils import count_words, reverse_words, capitalize_words, remove_duplicates, truncate
 
 
 def test_count_words():
@@ -22,3 +22,9 @@ def test_remove_duplicates():
     assert remove_duplicates(["a", "b", "a", "c"]) == ["a", "b", "c"]
     assert remove_duplicates([]) == []
     assert remove_duplicates(["x"]) == ["x"]
+
+
+def test_truncate():
+    assert truncate("hello world", 5) == "he..."
+    assert truncate("hi", 10) == "hi"
+    assert truncate("hello world", 8, "…") == "hello w…"
