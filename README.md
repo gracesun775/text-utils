@@ -8,6 +8,7 @@ Simple Python text utility functions.
 - `reverse_words(text)` — reverses the order of words
 - `capitalize_words(text)` — capitalizes the first letter of each word
 - `remove_duplicates(words)` — removes duplicate words from a list while preserving order
+- `truncate(text, max_length, suffix="...")` — truncates text to a maximum length
 
 ## Usage
 

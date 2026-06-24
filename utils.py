@@ -24,3 +24,10 @@ def remove_duplicates(words):
             seen.add(word)
             result.append(word)
     return result
+
+
+def truncate(text, max_length, suffix="..."):
+    """Truncate text to max_length characters, appending suffix if truncated."""
+    if len(text) <= max_length:
+        return text
+    return text[: max_length - len(suffix)] + suffix
